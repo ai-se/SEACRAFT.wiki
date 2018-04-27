@@ -1,4 +1,4 @@
-- ICSE 2016
+- ICSE 2016 - other co-located events
 - MSR 2016
 - FSE 2016
 - ASE 2016
